@@ -1,0 +1,6 @@
+{
+  "name": "LMS Database & Export Hub",
+  "description": "LMS administrative console for selecting database tables, filtering records by custom time range, previewing data interactively, and exporting to Excel (XLS) and JSON formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
